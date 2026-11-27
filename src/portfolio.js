@@ -19,11 +19,11 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Abdellah Portfolio",
+  title: "Portfolio d’Abdellah Chahdi",
   description:
-    "Passionate about building robust, responsive, and high-performance full-stack web applications.Transforming ideas into clean, efficient, and user-focused digital experiences.",
+    "Passionné par la création d’applications web full stack robustes, responsives et performantes. Je transforme des idées en expériences numériques claires, efficaces et centrées sur l’utilisateur.",
   og: {
-    title: "Abdellah Portfolio",
+    title: "Portfolio d’Abdellah Chahdi",
     type: "website",
     url: "http://ashutoshhathidara.com/",
   },
@@ -34,7 +34,7 @@ const greeting = {
   title: "Abdellah Chahdi",
   logo_name: "Abdellah Chahdi",
   subTitle:
-    "Passionate about building robust, responsive, and high-performance full-stack web applications.Transforming ideas into clean, efficient, and user-focused digital experiences.",
+    "Passionné par la création d’applications web full stack robustes, responsives et performantes. Je transforme des idées en expériences numériques claires, efficaces et centrées sur l’utilisateur.",
   resumeLink: "https://drive.google.com/drive/u/2/home",
   portfolio_repository: "",
   githubProfile: "https://github.com/ABDELLAH-03",
@@ -75,12 +75,12 @@ const socialMediaLinks = [
 const skills = {
   data: [
     {
-      title: "Full Stack Development",
+      title: "Développement full stack",
       fileName: "FullStackImg",
       skills: [
-        "⚡ Building responsive website front end using React-Redux",
-        "⚡ Developing mobile applications using Flutter, React Native",
-        "⚡ Creating application backend in Node & Express ",
+        "⚡ Création d’interfaces web responsives avec React et Redux",
+        "⚡ Développement d’applications mobiles avec Flutter et React Native",
+        "⚡ Création de backends applicatifs avec Node.js et Express",
       ],
       softwareSkills: [
         {
@@ -175,15 +175,43 @@ const skills = {
             color: "#4FC08D",
           },
         },
+        {
+          skillName: "TypeScript",
+          fontAwesomeClassname: "simple-icons:typescript",
+          style: {
+            color: "#3178C6",
+          },
+        },
+        {
+          skillName: "Dart",
+          fontAwesomeClassname: "simple-icons:dart",
+          style: {
+            color: "#0175C2",
+          },
+        },
+        {
+          skillName: "PHP",
+          fontAwesomeClassname: "simple-icons:php",
+          style: {
+            color: "#777BB4",
+          },
+        },
+        {
+          skillName: "Express.js",
+          fontAwesomeClassname: "simple-icons:express",
+          style: {
+            color: "#808080",
+          },
+        },
       ],
     },
 
     {
-      title: "Cloud Infra-Architecture",
+      title: "Infrastructure cloud",
       fileName: "CloudInfraImg",
       skills: [
-        "⚡ Experience working on multiple cloud platforms",
-        "⚡ Hosting and maintaining websites on virtual machine instances along with integration of databases",
+        "⚡ Expérience sur plusieurs plateformes cloud",
+        "⚡ Hébergement et maintenance de sites web sur des machines virtuelles, avec intégration de bases de données",
       ],
       softwareSkills: [
         {
@@ -228,15 +256,50 @@ const skills = {
             color: "#326CE5",
           },
         },
+        {
+          skillName: "MySQL",
+          fontAwesomeClassname: "simple-icons:mysql",
+          style: {
+            color: "#4479A1",
+          },
+        },
+        {
+          skillName: "SQLite",
+          fontAwesomeClassname: "simple-icons:sqlite",
+          style: {
+            color: "#0F80CC",
+          },
+        },
+        {
+          skillName: "Git",
+          fontAwesomeClassname: "simple-icons:git",
+          style: {
+            color: "#F05032",
+          },
+        },
+        {
+          skillName: "GitHub",
+          fontAwesomeClassname: "simple-icons:github",
+          style: {
+            color: "#808080",
+          },
+        },
+        {
+          skillName: "Postman",
+          fontAwesomeClassname: "simple-icons:postman",
+          style: {
+            color: "#FF6C37",
+          },
+        },
       ],
     },
     {
-      title: "UI/UX Design",
+      title: "Design UI/UX",
       fileName: "DesignImg",
       skills: [
-        "⚡ Designing highly attractive user interface for mobile and web applications",
-        "⚡ Customizing logo designs and building logos from scratch",
-        "⚡ Creating the flow of application functionalities to optimize user experience",
+        "⚡ Conception d’interfaces attractives pour les applications web et mobiles",
+        "⚡ Personnalisation et création de logos",
+        "⚡ Conception des parcours applicatifs pour optimiser l’expérience utilisateur",
       ],
       softwareSkills: [
         {
@@ -269,16 +332,16 @@ const skills = {
 const degrees = {
   degrees: [
     {
-      title: "Licence Professionnelle en Développement Informatique",
+      title: "Licence Professionnelle en Développement Web et Mobile",
       subtitle: "ISMAGI AGDAL",
       logo_path: "ISMAGI.png",
       alt_name:
         "INSTITUT SUPERIEURE DE MANAGEMENT D'ADMINISTRATION ET GENIE INFORMATIQUE",
       duration: "2025-2026",
       descriptions: [
-        "⚡ I have studied advanced frameworks and libraries including Laravel, Symfony, React, Vue.js, and Django, building full-stack web applications from the ground up.",
-        "⚡ I have worked with cross-platform and mobile development using Flutter, Dart, and iOS development, as well as backend technologies like Node.js and Express.js.",
-        "⚡ I have gained hands-on experience in Web Security, Cloud Computing with Microsoft Azure, and modern DevOps practices to build secure and scalable applications.",
+        "⚡ Étude de frameworks et bibliothèques avancés (Laravel, Symfony, React, Vue.js, Django) et création d’applications web full stack de bout en bout.",
+        "⚡ Développement mobile et multiplateforme (Flutter, Dart, iOS) et technologies backend telles que Node.js et Express.js.",
+        "⚡ Pratique de la sécurité web, du cloud avec Microsoft Azure et des méthodes DevOps pour créer des applications sûres et évolutives.",
       ],
     },
     {
@@ -287,9 +350,9 @@ const degrees = {
       logo_path: "iu_logo.png",
       duration: "2021 - 2023",
       descriptions: [
-        "⚡ I have studied core web technologies including HTML, CSS, and JavaScript, building responsive and interactive user interfaces.",
-        "⚡ I have worked with relational and non-relational databases such as MySQL and MongoDB, learning data modeling and query optimization.",
-        "⚡ I have also studied the fundamentals of Networking (Réseau), gaining knowledge of network protocols, infrastructure, and basic system administration.",
+        "⚡ Étude des technologies web de base (HTML, CSS, JavaScript) et création d’interfaces responsives et interactives.",
+        "⚡ Travail sur des bases de données relationnelles et non relationnelles (MySQL, MongoDB) : modélisation et optimisation des requêtes.",
+        "⚡ Étude des fondamentaux des réseaux : protocoles, infrastructure et bases de l’administration système.",
       ],
     },
     {
@@ -298,9 +361,9 @@ const degrees = {
       logo_path: "iiitk_logo.png",
       duration: "2020-2021",
       descriptions: [
-        "⚡ I have studied core scientific subjects including Mathematics, Physics, and Life & Earth Sciences, building a strong analytical and problem-solving foundation.",
-        "⚡ I have developed a solid understanding of scientific methods and logical reasoning through laboratory work and applied experiments.",
-        "⚡ I successfully obtained my Baccalauréat in Sciences de la Vie et de la Terre, which prepared me for pursuing technical and engineering studies.",
+        "⚡ Étude des matières scientifiques (mathématiques, physique, sciences de la vie et de la terre), base solide d’analyse et de résolution de problèmes.",
+        "⚡ Maîtrise de la démarche scientifique et du raisonnement logique grâce aux travaux pratiques.",
+        "⚡ Obtention du Baccalauréat en Sciences de la Vie et de la Terre, préparation aux études techniques.",
       ],
     },
   ],
@@ -377,7 +440,7 @@ const certifications = {
       color_code: "#2A73CC",
     },
     {
-      title: "Career Management",
+      title: "Les essentiels de la gestion de carrière",
       logo_path: "ibm_logo.png",
       certificate_link: `${carrer}`,
 
@@ -392,7 +455,7 @@ const certifications = {
       color_code: "#000000ef",
     },
     {
-      title: "IA Fundamentals",
+      title: "Fondamentaux de l’intelligence artificielle",
       logo_path: "ibm_logo.png",
       certificate_link: `${ia}`,
 
@@ -404,35 +467,45 @@ const certifications = {
 
 // Experience Page
 const experience = {
-  title: "Experience",
-  subtitle: "Internship",
+  title: "Expérience",
+  subtitle: "Stages",
   description:
-    "I completed two internships that significantly strengthened both my technical expertise and my soft skills. Throughout these experiences, I worked with modern web technologies such as React and Laravel, which enhanced my development capabilities and problem-solving approach. Additionally, collaborating in professional environments helped me improve my communication, teamwork, adaptability, and time management skills, allowing me to become more effective and confident in real-world projects.",
+    "J’ai effectué trois stages qui ont renforcé mes compétences techniques et relationnelles. J’y ai travaillé avec des technologies web modernes telles que React, Django, Laravel, PostgreSQL et Docker, et développé ma capacité à résoudre des problèmes. Le travail en milieu professionnel a aussi amélioré ma communication, mon esprit d’équipe, mon adaptabilité et ma gestion du temps.",
   header_image_path: "experience.svg",
   sections: [
     {
-      title: "Internships",
+      title: "Stages",
       work: true,
       experiences: [
         {
-          title: "Full Stack Developer",
-          company: "CAPELLA Engineering",
-          logo_path: "capella_3.png",
-          duration: "February 2024 - August 2024",
-          location: "Morocco, Mohammédia",
+          title: "Stagiaire en développement full stack",
+          company: "MP Maghreb",
+          logo_path: "mp_maghreb.svg",
+          duration: "Mai 2026 - Octobre 2026",
+          location: "Rabat, Maroc",
           description:
-            "Completed an internship at CAPELLA Engineering, where I contributed to the development of internal web applications aimed at digitizing and optimizing company workflows. Participated in building a local application to streamline task management and improve operational efficiency. Also assisted in developing a document management system to centralize, organize, and facilitate access to company files.",
+            "Développement d’une application web de gestion des KPI avec React, Django, PostgreSQL et Docker, avec une architecture multi-entreprises et multi-départements et quatre profils d’utilisateurs. Mise en place d’une messagerie, du déclenchement automatique d’actions correctives, d’un calendrier de saisie et d’une sauvegarde sur Google Drive.",
           color: "#000000",
         },
         {
-          title: "Full Stack Developer",
+          title: "Stagiaire en développement full stack",
+          company: "CAPELLA Engineering",
+          logo_path: "capella_3.png",
+          duration: "Février 2024 - Août 2024",
+          location: "Mohammédia, Maroc",
+          description:
+            "Contribution au développement d’applications web internes destinées à digitaliser et optimiser les processus de CAPELLA Engineering. Participation à la création d’une application locale de gestion des tâches et d’un système de gestion documentaire pour centraliser et organiser les fichiers de l’entreprise.",
+          color: "#000000",
+        },
+        {
+          title: "Stagiaire en développement full stack",
           company:
             "Ministère de l’Énergie, des Mines et de l’Environnement - Département de l’Environnement",
           logo_path: "ministere.png",
-          duration: "march 2023 - Mai 2023",
-          location: "Morocco, Rabat",
+          duration: "Mars 2023 - Mai 2023",
+          location: "Rabat, Maroc",
           description:
-            "Developed and maintained web applications for the Ministry of Energy, Mines and Environment. Implemented CI/CD pipelines reducing deployment time by 60%, and optimized application performance resulting in 40% faster load times.",
+            "Conception et réalisation d’une application web de gestion des interventions avec les frameworks Laravel et React.",
           color: "#000000",
         },
       ],
@@ -442,7 +515,7 @@ const experience = {
 
 // Projects Page
 const projectsHeader = {
-  title: "Projects",
+  title: "Projets",
   description:
     "My projects makes use of vast variety of latest technology tools. My best experience is to create Data Science projects and deploy them to web applications using cloud infrastructure.",
   avatar_image_path: "projects_image.svg",
@@ -483,10 +556,10 @@ const publications = {
 // Contact Page
 const contactPageData = {
   contactSection: {
-    title: "Contact Me",
+    title: "Contactez-moi",
     profile_image_path: "profile.png",
     description:
-      "Whether you want to discuss a collaboration, share an idea, or just say hello — I'd love to hear from you.",
+      "Pour discuter d’une collaboration, partager une idée ou simplement dire bonjour, écrivez-moi.",
   },
   blogSection: {
     title: "Blogs",

@@ -7,14 +7,14 @@ const skillsData = [
     id: "sk-1",
     icon: "</>",
     gradient: "linear-gradient(135deg, #29b6f6, #0288d1)",
-    category: "Programming Languages",
+    category: "Langages de programmation",
     skills: ["Java", "Python", "JavaScript", "TypeScript", "PHP", "Redux"],
   },
   {
     id: "sk-2",
     icon: "⊞",
     gradient: "linear-gradient(135deg, #ab47bc, #6a1b9a)",
-    category: "Frameworks & Libraries",
+    category: "Frameworks et bibliothèques",
     skills: [
       "React.js",
       "React Native",
@@ -31,7 +31,7 @@ const skillsData = [
     id: "sk-3",
     icon: "🗄",
     gradient: "linear-gradient(135deg, #ce93d8, #7b1fa2)",
-    category: "Databases & Data Systems",
+    category: "Bases de données",
     skills: ["MySQL", "SQL Server", "SQLite", "MongoDB (NoSQL)"],
   },
   {
@@ -46,7 +46,7 @@ const skillsData = [
       "Git",
       "Github",
       "GitLab",
-      "CI/CD Pipelines",
+      "Pipelines CI/CD",
       "Postman",
       "Vercel",
     ],
@@ -55,7 +55,7 @@ const skillsData = [
     id: "sk-5",
     icon: ">_",
     gradient: "linear-gradient(135deg, #f48fb1, #c2185b)",
-    category: "Tools & IDEs",
+    category: "Outils et IDE",
     skills: [
       "VS Code",
       "Visual Studio",
@@ -69,28 +69,28 @@ const skillsData = [
     id: "sk-6",
     icon: "≡",
     gradient: "linear-gradient(135deg, #ffb74d, #e65100)",
-    category: "Modeling & Methodologies",
+    category: "Modélisation et méthodes",
     skills: ["UML", "Merise", "Agile Scrum"],
   },
   {
     id: "sk-7",
     icon: "⚡",
     gradient: "linear-gradient(135deg, #4db6ac, #00695c)",
-    category: "Backend & APIs",
-    skills: ["RESTful APIs", "JWT Authentication", "API Integration", "JSON"],
+    category: "Backend et API",
+    skills: ["API REST", "Authentification JWT", "Intégration d’API", "JSON"],
   },
   {
     id: "sk-8",
     icon: "🌐",
     gradient: "linear-gradient(135deg, #81c784, #2e7d32)",
-    category: "Web & Mobile Technologies",
+    category: "Technologies web et mobiles",
     skills: [
       "HTML5",
       "CSS3",
-      "Accessibility",
+      "Accessibilité",
       "TailwindCSS",
       "React Native",
-      "Responsive Design",
+      "Design responsive",
     ],
   },
 ];
@@ -108,7 +108,7 @@ class Organizations extends Component {
         <div className="organizations-header-div">
           <Fade bottom duration={2000} distance="20px">
             <h1 className="organizations-header" style={{ color: theme.text }}>
-              Technical Skills
+              Compétences techniques
             </h1>
           </Fade>
         </div>

@@ -15,54 +15,54 @@ import store from "../../assets/images/store.jpeg";
 const projectsData = [
   {
     id: 1,
-    name: "Film Management",
-    category: "Web Apps",
+    name: "Gestion de films",
+    category: "Applications web",
     icon: "</>",
     iconGradient: "linear-gradient(135deg, #29b6f6, #0288d1)",
     liveUrl: "https://moviehub-ac.vercel.app/",
     githubUrl: "https://github.com/ABDELLAH-03/movies-app-",
     description:
-      "Collaborative film library with real-time tracking and production insights. Built with React-Vite and Tailwind CSS.",
+      "Bibliothèque de films collaborative avec suivi en temps réel, développée avec React (Vite) et Tailwind CSS.",
     features: [
-      "Real-time film tracking & updates",
-      "Collaborative library management",
-      "Responsive modern UI with Tailwind",
+      "Suivi des films en temps réel",
+      "Gestion collaborative de la bibliothèque",
+      "Interface moderne et responsive avec Tailwind",
     ],
     tags: ["React", "Vite", "Tailwind CSS", "JavaScript"],
     screenshot: film,
   },
   {
     id: 2,
-    name: "Meteo App",
-    category: "Web Apps",
+    name: "Application météo",
+    category: "Applications web",
     icon: "☁",
     iconGradient: "linear-gradient(135deg, #4dd0e1, #00838f)",
     liveUrl: "",
     githubUrl: "https://github.com/ABDELLAH-03/meteo-app",
     description:
-      "Weather app with real-time data and forecasts for any location worldwide using the OpenWeatherMap API.",
+      "Application météo affichant les données en temps réel et les prévisions pour toute ville grâce à l’API OpenWeatherMap.",
     features: [
-      "Real-time weather data via API",
-      "Multi-location search & forecast",
-      "Dynamic weather condition icons",
+      "Données météo en temps réel via une API",
+      "Recherche et prévisions pour plusieurs villes",
+      "Icônes météo dynamiques",
     ],
     tags: ["React", "Node.js", "OpenWeatherMap API", "CSS3"],
     screenshot: meteo,
   },
   {
     id: 3,
-    name: "Multi Player Card Game",
-    category: "Web Apps",
+    name: "Jeu de cartes multijoueur",
+    category: "Applications web",
     icon: "🃏",
     iconGradient: "linear-gradient(135deg, #ab47bc, #6a1b9a)",
     liveUrl: "",
     githubUrl: "https://github.com/ABDELLAH-03/game",
     description:
-      "Real-time multiplayer card game platform powered by Node.js, Socket.io and React with synchronized game state.",
+      "Plateforme de jeu de cartes multijoueur en temps réel avec Node.js, Socket.io et React.",
     features: [
-      "Real-time PVP via Socket.io",
-      "Synchronized game state management",
-      "MongoDB-backed player sessions",
+      "Parties entre joueurs en temps réel avec Socket.io",
+      "Synchronisation de l’état du jeu",
+      "Sessions des joueurs stockées dans MongoDB",
     ],
     tags: ["Node.js", "Socket.io", "React", "MongoDB"],
     screenshot: card,
@@ -70,35 +70,35 @@ const projectsData = [
   {
     id: 4,
     name: "Mini CMS",
-    category: "Web Apps",
+    category: "Applications web",
     icon: "≡",
     iconGradient: "linear-gradient(135deg, #ffb74d, #e65100)",
     liveUrl: "",
     githubUrl: "https://github.com/ABDELLAH-03/mini-cmsH",
     description:
-      "Content Management System with rich text editing via CKEditor, built with Laravel and SQLite.",
+      "Système de gestion de contenu avec éditeur de texte enrichi CKEditor, développé avec Laravel et SQLite.",
     features: [
-      "Rich text editing with CKEditor",
-      "Admin dashboard & content control",
-      "Laravel backend with SQLite",
+      "Édition de texte enrichi avec CKEditor",
+      "Tableau de bord d’administration et gestion du contenu",
+      "Backend Laravel avec SQLite",
     ],
     tags: ["Laravel", "SQLite", "Tailwind CSS", "CKEditor"],
     screenshot: cms,
   },
   {
     id: 5,
-    name: "E-commerce Store",
-    category: "Web Apps",
+    name: "Boutique e-commerce",
+    category: "Applications web",
     icon: "🛒",
     iconGradient: "linear-gradient(135deg, #81c784, #2e7d32)",
     liveUrl: "",
     githubUrl: "https://github.com/ABDELLAH-03/marketplace",
     description:
-      "Full-featured e-commerce platform with product catalog, cart management, and secure JWT authentication.",
+      "Plateforme e-commerce complète : catalogue de produits, panier et authentification sécurisée par JWT.",
     features: [
-      "JWT-secured user authentication",
-      "Product catalog & cart management",
-      "Django REST API backend",
+      "Authentification sécurisée par JWT",
+      "Catalogue de produits et gestion du panier",
+      "Backend API REST avec Django",
     ],
     tags: ["Django", "React", "JWT", "REST API", "SQLite"],
     screenshot: store,
@@ -190,7 +190,7 @@ function ProjectCard({ project, theme }) {
                 rel="noopener noreferrer"
                 className="fp-ext-btn"
                 style={{ color: theme.secondaryText }}
-                title="Live Demo"
+                title="Démo en ligne"
               >
                 <ExternalLinkIcon />
               </a>
@@ -215,7 +215,7 @@ function ProjectCard({ project, theme }) {
         </p>
 
         <div className="fp-features-label" style={{ color: theme.text }}>
-          <span className="fp-features-icon">⊞</span> Key Features
+          <span className="fp-features-icon">⊞</span> Fonctionnalités clés
         </div>
         <ul className="fp-features-list">
           {project.features.map((f, i) => (
@@ -279,13 +279,13 @@ class Projects extends Component {
               className="fp-main-title"
               style={{ color: theme.accentColor || "#29b6f6" }}
             >
-              Featured Projects
+              Projets phares
             </h1>
             <p
               className="fp-main-subtitle"
               style={{ color: theme.secondaryText }}
             >
-              A selection of my most impactful and innovative work
+              Une sélection de mes réalisations les plus marquantes
             </p>
           </Fade>
         </div>
@@ -317,7 +317,7 @@ class Projects extends Component {
               color: "#fff",
             }}
           >
-            More Projects
+            Plus de projets
           </a>
         </div>
 

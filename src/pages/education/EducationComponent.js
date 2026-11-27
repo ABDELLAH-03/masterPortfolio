@@ -27,7 +27,7 @@ class Education extends Component {
               </div>
               <div className="heading-text-div">
                 <h1 className="heading-text" style={{ color: theme.text }}>
-                  Education
+                  Formation
                 </h1>
               </div>
             </div>

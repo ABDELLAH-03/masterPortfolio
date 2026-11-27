@@ -56,7 +56,7 @@ export default class ResumePage extends Component {
   onDocumentLoadError = (error) => {
     console.error("Error loading PDF:", error);
     this.setState({
-      error: "Failed to load resume. Please try again later.",
+      error: "Impossible de charger le CV. Veuillez réessayer plus tard.",
       isLoading: false,
     });
   };
@@ -76,7 +76,7 @@ export default class ResumePage extends Component {
   render() {
     const theme = this.props.theme;
     const { pageWidth, numPages, currentPage, isLoading, error } = this.state;
-    const myResumePdf = "/CV-Abdellah-CHAHDi.pdf";
+    const myResumePdf = "/CV-Abdellah-CHAHDI.pdf";
 
     return (
       <div className="resume-main">
@@ -87,7 +87,7 @@ export default class ResumePage extends Component {
               {/* Download Button */}
               <div className="download-btn">
                 <Button
-                  text="📃 Download Resume"
+                  text="📃 Télécharger le CV"
                   newTab={true}
                   href={myResumePdf}
                   theme={theme}
@@ -101,7 +101,7 @@ export default class ResumePage extends Component {
               {isLoading && !error && (
                 <div className="resume-loading">
                   <div className="loading-spinner"></div>
-                  <p>Loading resume...</p>
+                  <p>Chargement du CV...</p>
                 </div>
               )}
 
@@ -127,9 +127,9 @@ export default class ResumePage extends Component {
                   <button
                     onClick={() => window.location.reload()}
                     className="retry-btn"
-                    aria-label="Reload resume"
+                    aria-label="Recharger le CV"
                   >
-                    Try Again
+                    Réessayer
                   </button>
                 </div>
               )}
@@ -144,7 +144,7 @@ export default class ResumePage extends Component {
                     loading={
                       <div className="resume-loading">
                         <div className="loading-spinner"></div>
-                        <p>Loading resume...</p>
+                        <p>Chargement du CV...</p>
                       </div>
                     }
                   >
@@ -168,20 +168,20 @@ export default class ResumePage extends Component {
                         onClick={this.goToPreviousPage}
                         disabled={currentPage === 1}
                         className="pagination-btn"
-                        aria-label="Previous page"
+                        aria-label="Page précédente"
                       >
-                        ← Previous
+                        ← Précédent
                       </button>
                       <span className="page-info" aria-live="polite">
-                        Page {currentPage} of {numPages}
+                        Page {currentPage} sur {numPages}
                       </span>
                       <button
                         onClick={this.goToNextPage}
                         disabled={currentPage === numPages}
                         className="pagination-btn"
-                        aria-label="Next page"
+                        aria-label="Page suivante"
                       >
-                        Next →
+                        Suivant →
                       </button>
                     </div>
                   )}

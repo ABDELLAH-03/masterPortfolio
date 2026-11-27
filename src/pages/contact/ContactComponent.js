@@ -30,13 +30,13 @@ const Contact = (props) => {
 
   const validate = () => {
     const e = {};
-    if (!formData.name.trim()) e.name = "Name is required";
-    if (!formData.email.trim()) e.email = "Email is required";
+    if (!formData.name.trim()) e.name = "Le nom est obligatoire";
+    if (!formData.email.trim()) e.email = "L’e-mail est obligatoire";
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email))
-      e.email = "Invalid email";
-    if (!formData.message.trim()) e.message = "Message is required";
+      e.email = "E-mail invalide";
+    if (!formData.message.trim()) e.message = "Le message est obligatoire";
     else if (formData.message.length < 10)
-      e.message = "Too short (min 10 chars)";
+      e.message = "Message trop court (10 caractères minimum)";
     setErrors(e);
     return Object.keys(e).length === 0;
   };
@@ -65,12 +65,16 @@ const Contact = (props) => {
 
   const contactItems = [
     {
-      label: "Email",
+      label: "E-mail",
       value: "abdellah.chahdi.03@gmail.com",
       href: "mailto:abdellah.chahdi.03@gmail.com",
     },
-    { label: "Phone", value: "+212 688 967 390", href: "tel:+212688967390" },
-    { label: "Location", value: "Salé, Morocco", href: "#" },
+    {
+      label: "Téléphone",
+      value: "+212 688 967 390",
+      href: "tel:+212688967390",
+    },
+    { label: "Adresse", value: "Salé, Maroc", href: "#" },
   ];
 
   return (
@@ -100,7 +104,7 @@ const Contact = (props) => {
               </p>
               <SocialMedia theme={theme} />
               <div className="resume-btn-div">
-                <Button text="See My Resume" href="/resume" theme={theme} />
+                <Button text="Voir mon CV" href="/resume" theme={theme} />
               </div>
             </div>
           </div>
@@ -114,9 +118,9 @@ const Contact = (props) => {
                 {contactItems.map((c) => (
                   <a key={c.label} href={c.href} className="glass-item">
                     <div className="glass-icon">
-                      {c.label === "Email" && "📧"}
-                      {c.label === "Phone" && "📱"}
-                      {c.label === "Location" && "📍"}
+                      {c.label === "E-mail" && "📧"}
+                      {c.label === "Téléphone" && "📱"}
+                      {c.label === "Adresse" && "📍"}
                     </div>
                     <div className="glass-text">
                       <div
@@ -143,18 +147,18 @@ const Contact = (props) => {
                   className="address-heading-text"
                   style={{ color: theme.text }}
                 >
-                  Send a Message
+                  Envoyer un message
                 </h1>
 
                 {submitted && (
                   <p className="success-message">
-                    ✓ Message sent successfully!
+                    ✓ Message envoyé avec succès !
                   </p>
                 )}
 
                 <input
                   type="text"
-                  placeholder="Your Name"
+                  placeholder="Votre nom"
                   value={formData.name}
                   onChange={(e) =>
                     setFormData({ ...formData, name: e.target.value })
@@ -164,7 +168,7 @@ const Contact = (props) => {
 
                 <input
                   type="email"
-                  placeholder="Your Email"
+                  placeholder="Votre e-mail"
                   value={formData.email}
                   onChange={(e) =>
                     setFormData({ ...formData, email: e.target.value })
@@ -173,7 +177,7 @@ const Contact = (props) => {
                 />
 
                 <textarea
-                  placeholder="Write your message..."
+                  placeholder="Écrivez votre message..."
                   rows="6"
                   value={formData.message}
                   onChange={(e) =>
@@ -187,7 +191,7 @@ const Contact = (props) => {
                   disabled={isSubmitting}
                   className="send-btn"
                 >
-                  {isSubmitting ? "Sending..." : "Send Message"}
+                  {isSubmitting ? "Envoi..." : "Envoyer"}
                 </button>
               </form>
             </div>
