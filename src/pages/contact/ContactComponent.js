@@ -11,6 +11,7 @@ import "./ContactComponent.css";
 import { contactPageData } from "../../portfolio.js";
 
 const ContactData = contactPageData.contactSection;
+const errorStyle = { color: "#d32f2f", fontSize: "14px", margin: "0" };
 
 const Contact = (props) => {
   const { theme, onToggle } = props;
@@ -20,7 +21,8 @@ const Contact = (props) => {
     email: "",
     message: "",
   });
-  const [, setErrors] = useState({});
+  const [errors, setErrors] = useState({});
+  const [sendError, setSendError] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
@@ -44,6 +46,8 @@ const Contact = (props) => {
   const handleSubmit = async (ev) => {
     ev.preventDefault();
     if (!validate()) return;
+    setSendError("");
+    setSubmitted(false);
     setIsSubmitting(true);
 
     try {
@@ -59,6 +63,9 @@ const Contact = (props) => {
       setTimeout(() => setSubmitted(false), 5000);
     } catch (error) {
       console.error("EmailJS error:", error);
+      setSendError(
+        "Échec de l’envoi. Réessayez ou écrivez à abdellah.chahdi.03@gmail.com."
+      );
     }
     setIsSubmitting(false);
   };
@@ -142,7 +149,7 @@ const Contact = (props) => {
             </div>
 
             <div>
-              <form onSubmit={handleSubmit} className="contact-form">
+              <form onSubmit={handleSubmit} className="contact-form" noValidate>
                 <h1
                   className="address-heading-text"
                   style={{ color: theme.text }}
@@ -165,6 +172,11 @@ const Contact = (props) => {
                   }
                   className="contact-input"
                 />
+                {errors.name && (
+                  <p role="alert" style={errorStyle}>
+                    {errors.name}
+                  </p>
+                )}
 
                 <input
                   type="email"
@@ -175,6 +187,11 @@ const Contact = (props) => {
                   }
                   className="contact-input"
                 />
+                {errors.email && (
+                  <p role="alert" style={errorStyle}>
+                    {errors.email}
+                  </p>
+                )}
 
                 <textarea
                   placeholder="Écrivez votre message..."
@@ -185,6 +202,17 @@ const Contact = (props) => {
                   }
                   className="contact-input contact-textarea"
                 />
+                {errors.message && (
+                  <p role="alert" style={errorStyle}>
+                    {errors.message}
+                  </p>
+                )}
+
+                {sendError && (
+                  <p role="alert" style={errorStyle}>
+                    {sendError}
+                  </p>
+                )}
 
                 <button
                   type="submit"
